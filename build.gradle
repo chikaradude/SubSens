@@ -1,5 +1,5 @@
 plugins {
-    id 'net.fabricmc.fabric-loom' version '1.17-SNAPSHOT'
+    id 'net.fabricmc.fabric-loom' version '1.19-SNAPSHOT'
     id 'maven-publish'
 }
 
@@ -15,8 +15,6 @@ loom {
 
     mods {
         "subsense" {
-            sourceSet sourceSets.main
-            sourceSet sourceSets.client
         }
     }
 }
@@ -89,7 +87,6 @@ publishing {
     publications {
         create("mavenJava", MavenPublication) {
             artifactId = project.archives_base_name
-            from components.java
         }
     }
 
